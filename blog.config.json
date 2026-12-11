@@ -22,7 +22,9 @@
   "cadenceDays": 7,
   "homeLatest": 3,
   "staticPages": [
-    "/"
+    "/",
+    "/kouching-na-russkom-heidelberg.html",
+    "/teams-schulen-heidelberg.html"
   ],
   "indexNowKey": "27f54306eff777e41b7f46a3e9b6c0d9",
   "previewSecret": "2af5a27388ffaba3",
